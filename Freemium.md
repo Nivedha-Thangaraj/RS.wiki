@@ -18,7 +18,28 @@ First Name|Text|Blank|Yes|Enter at least 3 English characters. No numbers or sym
 Last Name|Text|Blank|Yes|Enter at least 1 English character. No numbers or symbols.
 Company Name|Text|Blank|Yes|Aplhabets, numbers, and symbols allowed. 
 Phone Number|Numeric|Blank|No|No less than 10 digits. Should include country code.
-Business Email|Email Field|Blank|Yes|Should have a business email domain and contain @. 
+Business Email|Email Field|Blank|Yes| Email Should have a business domain and contain @. It should not end with a space. 
+Send Verification Code|Push Button|Disabled|Yes|Once all previous fields have valid inputs, the button will be enabled. The user has to click on it to get an email that contains the verification code.
+Verification Code|Text|Disabled|Yes|Verification code can be pasted or typed. Field is enabled after **Send Verification Code** is clicked. 
+Verify Email Address|Push Button|Disabled|Yes|Button is enabled after the verification code is entered.  
+Password|Password|Disabled|Yes|Password must be at least 8 characters long, and should contain at least one number, one special character, and one upper case & one lower-case letter. The field is enabled after the email is successfully verified. 
+Confirm Password|Password|Disabled|Yes|Should match the content of **Password** exactly. 
+ReachStream Terms and Conditions|Check Box|Unchecked|Yes|Has to be checked to proceed. 
+Create Account|Push Button|Disabled|Yes|All fields should have valid entries. 
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
 
 
 
