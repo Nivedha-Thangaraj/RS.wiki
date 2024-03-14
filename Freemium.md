@@ -27,6 +27,15 @@ Confirm Password|Password|Disabled|Yes|Should match the content of **Password** 
 ReachStream Terms and Conditions|Check Box|Unchecked|Yes|Has to be checked to proceed. 
 Create Account|Push Button|Disabled|Yes|All fields should have valid entries. 
 
+ReachStream 2.0 – A Functional Workflow 
+
+ 
+
+**Introduction**
+
+ 
+
+This document contains all functional specifications of ReachStream. The information is collected from the development team in coordination with the Project Management team so that all the functionalities and features match with the requirement that was collected by various surveys made and passed on to the development team. 
 
 
 
