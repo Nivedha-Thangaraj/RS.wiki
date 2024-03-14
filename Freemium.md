@@ -15,4 +15,20 @@ The Sign-up page for the Freemium plan looks like this: <br>  <br> <img src= "ht
 Field Name| Field Type| Default Value| Required| Valid Input|
 ----------|-----------|--------------|---------|------------|
 First Name|Text|Blank|Yes|Enter at least 3 English characters. No numbers or symbols.
-Lat Name|Text||Blank|Yes|Enter at least 1 English character. No numbers or symbols.
+Last Name|Text|Blank|Yes|Enter at least 1 English character. No numbers or symbols.
+Company Name|Text|Blank|Yes|Aplhabets, numbers, and symbols allowed. 
+Phone Number|Numeric|Blank|No|No less than 10 digits. Should include country code.
+Business Email|Email Field|Blank|Yes|Should have a business email domain and contain @. 
+
+
+
+
+
+
+
+
+
+
+
+
+
